@@ -1,6 +1,6 @@
 name: apiverve_webpconverter
 description: "WebP Converter transforms WebP images to classic formats like PNG and JPG, or converts other formats to WebP for better compression. Essential for handling modern web images."
-version: 1.2.7
+version: 1.2.8
 homepage: https://apiverve.com/marketplace/webpconverter?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/webpconverter-api/tree/main/dart
 
